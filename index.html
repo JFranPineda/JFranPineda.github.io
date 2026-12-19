@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Jesus Pineda, desarrollador full stack</title>
-<meta name="description" content="Plataformas web y de educación en línea con React, TypeScript, Node.js y Python. Proyectos, código y forma de trabajo con agentes de IA.">
+<meta name="description" content="Plataformas de educación en línea y agentes de IA con TypeScript, React, Python y SQL. Proyectos, código y forma de trabajo.">
 <meta property="og:title" content="Jesus Pineda, desarrollador full stack">
-<meta property="og:description" content="Plataformas web y de educación en línea, código y forma de trabajo con agentes de IA.">
+<meta property="og:description" content="Plataformas de educación en línea y agentes de IA con TypeScript, React, Python y SQL. Proyectos, código y forma de trabajo.">
 <meta property="og:image" content="https://jfranpineda.github.io/img/compartir.jpg">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2239'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='%23fff'%3EJP%3C/text%3E%3C/svg%3E">
@@ -18,20 +18,31 @@
 <body>
 <header class="portada">
   <nav aria-label="Secciones">
-    <a href="#proyectos">Proyectos</a>
-    <a href="#codigo">Código</a>
+    <a href="#educacion">Educación</a>
+    <a href="#agentes">Agentes</a>
     <a href="#trabajo">Cómo trabajo</a>
+    <a href="#codigo">Código</a>
     <a href="#contacto">Contacto</a>
   </nav>
   <div class="titular">
     <h1>Jesus Pineda, desarrollador full stack</h1>
-    <p>Construyo plataformas web y de educación en línea con React, TypeScript, Node.js y Python. Trabajo a diario con agentes de IA.</p>
+    <p>Construyo plataformas de educación en línea y agentes de IA con TypeScript, React, Python y SQL.</p>
   </div>
   <img class="escena" src="img/math-jump.webp" width="1440" height="763" alt="Nivel del juego Math Jump: un personaje corre entre monedas con el símbolo pi y un bloque de pregunta.">
 </header>
 
 <main>
-<section id="proyectos" class="banda">
+<section class="banda noche">
+  <h2>Con qué trabajo</h2>
+  <dl class="cuatro">
+    <div><dt>Frontend y backend</dt><dd>TypeScript, React, Tailwind CSS, Node.js, Python, PHP, C# y Java.</dd></div>
+    <div><dt>Datos</dt><dd>SQL, PostgreSQL, MySQL y Redis. Diseño esquemas, migraciones e índices.</dd></div>
+    <div><dt>Agentes de programación</dt><dd>Claude Code, Codex y Gemini, con Skills propias, servidores MCP y línea de comandos.</dd></div>
+    <div><dt>Agentes con API</dt><dd>API de Claude, OpenAI y n8n, con herramientas, sesiones y control de costos.</dd></div>
+  </dl>
+</section>
+
+<section id="educacion" class="banda">
   <div class="caso">
     <div>
       <h2>Math Jump, un juego dentro del aula</h2>
@@ -52,16 +63,59 @@
     </div>
     <img src="img/richi.webp" width="1280" height="800" loading="lazy" alt="Portada del sitio de Richi Academy.">
   </div>
+</section>
 
+<section id="agentes" class="banda cielo">
+  <h2>Agentes de IA que construí</h2>
+  <div class="intro">
+    <h3>Agente de ventas para WhatsApp</h3>
+    <p>Busca productos, revisa stock y compatibilidad, arma el carrito, cotiza y genera el enlace de pago. Tiene prohibido inventar precios o stock: los consulta con una herramienta.</p>
+  </div>
+  <ol class="flujo">
+    <li><b>Llega el mensaje</b>Se descarta lo que no viene de un cliente.</li>
+    <li><b>Redis controla el turno</b>Evita responder dos veces y recupera la conversación.</li>
+    <li><b>El agente decide</b>Responde o elige una de sus 9 herramientas.</li>
+    <li><b>La herramienta consulta</b>Trae el dato real del ERP o del sistema de pagos.</li>
+    <li><b>Responde o deriva</b>Si hace falta, pasa la conversación a una persona.</li>
+  </ol>
+  <p class="datos"><strong>OpenAI, n8n, Redis, Chatwoot, Odoo, Mercado Pago.</strong></p>
+
+  <div class="intro segundo">
+    <h3>Asistente dentro del ERP</h3>
+    <p>Responde preguntas sobre el proyecto abierto y dice en qué pantalla está cada dato.</p>
+  </div>
+  <dl>
+    <div><dt>Respeta los permisos</dt><dd>Lee el proyecto con los permisos de quien pregunta. Lo que esa persona no puede ver tampoco llega a la IA.</dd></div>
+    <div><dt>Mide lo que cuesta</dt><dd>Guarda los tokens y el costo aproximado de cada pregunta, por usuario y por proyecto.</dd></div>
+    <div><dt>Cambia de proveedor</dt><dd>Hoy funciona con Claude o Kimi. Agregar otro es un archivo nuevo y una línea de registro.</dd></div>
+  </dl>
+  <p class="datos pie"><strong>API de Claude, Python, Odoo, PostgreSQL.</strong></p>
+</section>
+
+<section id="trabajo" class="banda">
+  <h2>Cómo trabajo con agentes de programación</h2>
+  <ol class="pasos">
+    <li><h3>Planifico</h3><p>Escribo qué se construye, en qué pasos y cómo se comprueba cada uno.</p></li>
+    <li><h3>Pongo límites</h3><p>El agente lee las reglas del proyecto antes de tocar el código.</p></li>
+    <li><h3>Leo y reviso</h3><p>Pido pruebas también de los casos que deben fallar.</p></li>
+    <li><h3>Decido</h3><p>Si no resuelve el problema, no se publica. Nada llega a producción sin mi aprobación.</p></li>
+  </ol>
   <div class="caso">
     <div>
-      <h2>SIMI Virtual Sign</h2>
-      <p>Convierte un Word en una versión final en PDF y verifica las firmas hechas con DNI electrónico. Si el archivo firmado no es, byte por byte, esa versión más una firma, lo rechaza y explica por qué.</p>
-      <p>Admite varios firmantes, cada uno con su enlace, y tiene una página pública para comprobar un documento.</p>
-      <p class="datos"><strong>Python, Django, pyHanko, Docker, GitHub Actions.</strong> Más de 270 pruebas.</p>
-      <p><a class="enlace" href="https://firma.talktosimi.com">Visitar firma.talktosimi.com</a></p>
+      <h3>Un caso real: cursos que no terminaban de borrarse</h3>
+      <p><b>Problema.</b> Dos cursos del aula quedaron marcados como «se borrará en unos momentos» para siempre.</p>
+      <p><b>Causa.</b> Tenían sesiones antiguas de un módulo de videoclases ya desactivado. Moodle fallaba a mitad del borrado, con el curso ya marcado.</p>
+      <p><b>Decisión.</b> Resolverlo en un plugin propio, sin tocar el núcleo, y agregar una página para rescatar los cursos atascados que muestra el error en vez de callarlo.</p>
+      <p><b>Comprobación.</b> Cuatro pruebas automáticas y una revisión en el navegador. En la prueba, el borrado bajó de 31 segundos a 1.</p>
     </div>
-    <img src="img/firma.webp" width="1280" height="800" loading="lazy" alt="Portada de SIMI Virtual Sign.">
+    <figure>
+      <figcaption>Reglas reales que el agente lee en el proyecto del aula</figcaption>
+      <ul>
+        <li>NUNCA editar core de Moodle. Si una tarea parece exigir core: parar y escalar al usuario.</li>
+        <li>Verificación SIEMPRE en navegador con captura: 1440&nbsp;px y 390&nbsp;px, como admin y como alumno. Sin captura no hay «hecho».</li>
+        <li>Nunca contraseñas ni datos de alumnos en el repo.</li>
+      </ul>
+    </figure>
   </div>
 </section>
 
@@ -92,24 +146,26 @@
 </section>
 
 <section class="banda">
-  <h2>Proyectos privados</h2>
-  <p>El código es de clientes o de la empresa, pero puedo mostrarlos funcionando en una llamada.</p>
-  <dl>
-    <div><dt>Complemento de AutoCAD</dt><dd>Genera planos eléctricos, calcula rutas y sincroniza los datos con el ERP. Lo desarrollamos entre 4 personas.<span>C#, .NET 8, Python, Odoo. Más de 3000 pruebas.</span></dd></div>
-    <div><dt>Agente de ventas para WhatsApp</dt><dd>Busca productos, consulta stock, arma el carrito, cotiza y gestiona el pago. Pasa la conversación a una persona cuando hace falta.<span>n8n, OpenAI, Chatwoot, Redis, Odoo.</span></dd></div>
-    <div><dt>App móvil de nutrición</dt><dd>Planes de alimentación, recetas y evolución del paciente en iOS y Android.<span>React Native, Laravel, Odoo.</span></dd></div>
-  </dl>
-</section>
+  <div class="caso">
+    <div>
+      <h2>SIMI Virtual Sign</h2>
+      <p>Convierte un Word en una versión final en PDF y verifica las firmas hechas con DNI electrónico. Si el archivo firmado no es, byte por byte, esa versión más una firma, lo rechaza y explica por qué.</p>
+      <p>Admite varios firmantes, cada uno con su enlace, y tiene una página pública para comprobar un documento.</p>
+      <p class="datos"><strong>Python, Django, pyHanko, Docker, GitHub Actions.</strong> Más de 270 pruebas.</p>
+      <p><a class="enlace" href="https://firma.talktosimi.com">Visitar firma.talktosimi.com</a></p>
+    </div>
+    <img src="img/firma.webp" width="1280" height="800" loading="lazy" alt="Portada de SIMI Virtual Sign.">
+  </div>
 
-<section id="trabajo" class="banda cielo">
-  <h2>Cómo trabajo con agentes de IA</h2>
-  <ol>
-    <li><h3>Escribo el plan</h3><p>Qué se construye, en qué pasos y cómo se comprueba cada uno.</p></li>
-    <li><h3>Pongo los límites en el repositorio</h3><p>El agente lee las reglas del proyecto antes de tocar nada. En Moodle, por ejemplo, tiene prohibido modificar el núcleo.</p></li>
-    <li><h3>Reviso y pido pruebas</h3><p>También de los casos que deben fallar, no solo de los que deben funcionar.</p></li>
-    <li><h3>Decido qué se publica</h3><p>Ningún cambio llega a producción sin mi aprobación.</p></li>
-  </ol>
-  <p>Uso sobre todo Claude Code, y también Gemini, la API de Claude, OpenAI y n8n.</p>
+  <div class="privados">
+    <h2>Otros proyectos</h2>
+    <p>El código es privado, pero puedo mostrarlos funcionando en una llamada.</p>
+    <dl>
+      <div><dt>Buscador de empresas en PostgreSQL</dt><dd>Reúne 10 119 empresas y 17 936 contactos para un equipo comercial. Guarda intacta cada descarga, arma aparte la ficha vigente y encuentra resultados aunque falten tildes o haya errores.<span>SQL, PostgreSQL, FastAPI, React, TypeScript.</span></dd></div>
+      <div><dt>Complemento de AutoCAD</dt><dd>Genera planos eléctricos, calcula rutas y sincroniza los datos con el ERP. Lo desarrollamos entre 4 personas.<span>C#, .NET 8, Python, Odoo. Más de 3000 pruebas.</span></dd></div>
+      <div><dt>App móvil de nutrición</dt><dd>Planes de alimentación, recetas y evolución del paciente en iOS y Android.<span>React Native, Laravel, Odoo.</span></dd></div>
+    </dl>
+  </div>
 </section>
 </main>
 
