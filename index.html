@@ -1,13 +1,122 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="es">
 <head>
-    <title>CEO Jesus Pineda</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jesus Pineda, desarrollador full stack</title>
+<meta name="description" content="Plataformas web y de educación en línea con React, TypeScript, Node.js y Python. Proyectos, código y forma de trabajo con agentes de IA.">
+<meta property="og:title" content="Jesus Pineda, desarrollador full stack">
+<meta property="og:description" content="Plataformas web y de educación en línea, código y forma de trabajo con agentes de IA.">
+<meta property="og:image" content="https://jfranpineda.github.io/img/compartir.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2239'/%3E%3Ctext x='16' y='22' font-family='sans-serif' font-size='16' font-weight='700' text-anchor='middle' fill='%23fff'%3EJP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="estilos.css">
 </head>
-
 <body>
-    <h1> This is my first web page powered by GitHub Pages</h1>
-    <h3>Author: @JFranPineda</h3>
-    <p>Thanks Github & MIT!</p>
-</body>
+<header class="portada">
+  <nav aria-label="Secciones">
+    <a href="#proyectos">Proyectos</a>
+    <a href="#codigo">Código</a>
+    <a href="#trabajo">Cómo trabajo</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+  <div class="titular">
+    <h1>Jesus Pineda, desarrollador full stack</h1>
+    <p>Construyo plataformas web y de educación en línea con React, TypeScript, Node.js y Python. Trabajo a diario con agentes de IA.</p>
+  </div>
+  <img class="escena" src="img/math-jump.webp" width="1440" height="763" alt="Nivel del juego Math Jump: un personaje corre entre monedas con el símbolo pi y un bloque de pregunta.">
+</header>
 
+<main>
+<section id="proyectos" class="banda">
+  <div class="caso">
+    <div>
+      <h2>Math Jump, un juego dentro del aula</h2>
+      <p>Es el juego de la portada. El alumno recorre un tema corriendo y saltando, y cada bloque le hace una pregunta de matemáticas. Lo construí para Richi Academy y está en beta.</p>
+      <p>El profesor no aprende una herramienta nueva: escribe en el banco de preguntas de Moodle y el juego se actualiza. El servidor decide la respuesta correcta, el tiempo y la nota, para que no se puedan alterar desde el navegador.</p>
+      <p class="datos"><strong>React, TypeScript, PHP, Moodle, MySQL.</strong> Más de 450 pruebas PHPUnit.</p>
+    </div>
+    <img src="img/mapa.webp" width="1040" height="400" loading="lazy" alt="Mapa de mundos de Math Jump con tres mundos: trigonometría, funciones exponenciales y logaritmos.">
+  </div>
+
+  <div class="caso">
+    <div>
+      <h2>Aula virtual y sitio de Richi Academy</h2>
+      <p>Una academia de matemáticas en línea. Migré su aula de Moodle 4.3 a 5.3, en producción desde octubre de 2026, y desarrollé el tema y los plugins sin modificar el núcleo de Moodle.</p>
+      <p>El sitio comercial se genera desde el mismo Moodle.</p>
+      <p class="datos"><strong>PHP, Moodle, MySQL, Docker, Nginx.</strong></p>
+      <p><a class="enlace" href="https://richiacademy.com">Visitar richiacademy.com</a></p>
+    </div>
+    <img src="img/richi.webp" width="1280" height="800" loading="lazy" alt="Portada del sitio de Richi Academy.">
+  </div>
+
+  <div class="caso">
+    <div>
+      <h2>SIMI Virtual Sign</h2>
+      <p>Convierte un Word en una versión final en PDF y verifica las firmas hechas con DNI electrónico. Si el archivo firmado no es, byte por byte, esa versión más una firma, lo rechaza y explica por qué.</p>
+      <p>Admite varios firmantes, cada uno con su enlace, y tiene una página pública para comprobar un documento.</p>
+      <p class="datos"><strong>Python, Django, pyHanko, Docker, GitHub Actions.</strong> Más de 270 pruebas.</p>
+      <p><a class="enlace" href="https://firma.talktosimi.com">Visitar firma.talktosimi.com</a></p>
+    </div>
+    <img src="img/firma.webp" width="1280" height="800" loading="lazy" alt="Portada de SIMI Virtual Sign.">
+  </div>
+</section>
+
+<section id="codigo" class="banda noche">
+  <div class="caso">
+    <div>
+      <h2>Código que puedes leer</h2>
+      <p>Este es el frontend de un sistema de mantenimiento predictivo industrial. Está dividido en módulos que se instalan por separado: el servidor dice cuáles tiene cada cliente y el navegador descarga solo esos.</p>
+      <p>Si el servidor instala un módulo que todavía no tiene pantalla, la aplicación arranca igual.</p>
+      <p class="datos"><strong>React 19, TypeScript, Redux Toolkit, Tailwind CSS 4, Vite.</strong> 171 pruebas con Vitest.</p>
+      <p><a class="enlace" href="https://github.com/JFranPineda/predictive-front">Ver el repositorio</a></p>
+      <p><a class="enlace" href="https://github.com/JFranPineda/predictive-front/blob/main/src/app/moduleRegistry.ts">Ver este archivo completo</a></p>
+    </div>
+    <pre tabindex="0" aria-label="Función loadModules en TypeScript"><code>export async function loadModules(
+  installedCodes: string[],
+): Promise&lt;ModuleDefinition[]&gt; {
+  const loaders = installedCodes.flatMap(
+    (code) =&gt; LOADERS[code] ?? [],
+  );
+  const definitions = await Promise.all(
+    loaders.map((load) =&gt; load()),
+  );
+  return definitions.map(
+    (entry) =&gt; entry.default,
+  );
+}</code></pre>
+  </div>
+</section>
+
+<section class="banda">
+  <h2>Proyectos privados</h2>
+  <p>El código es de clientes o de la empresa, pero puedo mostrarlos funcionando en una llamada.</p>
+  <dl>
+    <div><dt>Complemento de AutoCAD</dt><dd>Genera planos eléctricos, calcula rutas y sincroniza los datos con el ERP. Lo desarrollamos entre 4 personas.<span>C#, .NET 8, Python, Odoo. Más de 3000 pruebas.</span></dd></div>
+    <div><dt>Agente de ventas para WhatsApp</dt><dd>Busca productos, consulta stock, arma el carrito, cotiza y gestiona el pago. Pasa la conversación a una persona cuando hace falta.<span>n8n, OpenAI, Chatwoot, Redis, Odoo.</span></dd></div>
+    <div><dt>App móvil de nutrición</dt><dd>Planes de alimentación, recetas y evolución del paciente en iOS y Android.<span>React Native, Laravel, Odoo.</span></dd></div>
+  </dl>
+</section>
+
+<section id="trabajo" class="banda cielo">
+  <h2>Cómo trabajo con agentes de IA</h2>
+  <ol>
+    <li><h3>Escribo el plan</h3><p>Qué se construye, en qué pasos y cómo se comprueba cada uno.</p></li>
+    <li><h3>Pongo los límites en el repositorio</h3><p>El agente lee las reglas del proyecto antes de tocar nada. En Moodle, por ejemplo, tiene prohibido modificar el núcleo.</p></li>
+    <li><h3>Reviso y pido pruebas</h3><p>También de los casos que deben fallar, no solo de los que deben funcionar.</p></li>
+    <li><h3>Decido qué se publica</h3><p>Ningún cambio llega a producción sin mi aprobación.</p></li>
+  </ol>
+  <p>Uso sobre todo Claude Code, y también Gemini, la API de Claude, OpenAI y n8n.</p>
+</section>
+</main>
+
+<footer id="contacto" class="banda noche">
+  <h2>Contacto</h2>
+  <p>Vivo en Lima, trabajo en remoto y llevo 6 años desarrollando software.</p>
+  <p class="salidas"><a class="enlace" href="mailto:jpinedas@uni.pe">jpinedas@uni.pe</a> <a class="enlace" href="https://www.linkedin.com/in/jfranpineda">LinkedIn</a> <a class="enlace" href="https://github.com/JFranPineda">GitHub</a></p>
+</footer>
+</body>
 </html>
