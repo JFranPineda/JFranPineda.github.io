@@ -1,10 +1,24 @@
-# JFranPineda.github.io
+# Portafolio de Jesus Pineda
 
-Portafolio de Jesus Pineda, desarrollador full stack: https://jfranpineda.github.io
+https://jfranpineda.github.io
 
-HTML y CSS, sin JavaScript ni paso de compilación. GitHub Pages publica la rama `main` tal como está.
+React, TypeScript y Vite. El HTML se genera al compilar, así que los proyectos se leen aunque no cargue el JavaScript.
 
-**No agregar un archivo `CNAME`, un service worker ni una carpeta llamada como otro repositorio.** Los demás
-proyectos de la cuenta se publican bajo este mismo dominio y esos cambios podrían afectarlos.
+- `src/game/`: el juego de la portada. `engine.ts` tiene las reglas, sin DOM ni canvas; `measure.ts` convierte las
+  letras del nombre en plataformas.
+- `src/gallery/`: la galería de proyectos. `walk.ts` calcula el recorrido. En pantallas chicas o con movimiento
+  reducido se muestra la lista, con el mismo contenido.
 
-La licencia del repositorio cubre el código de la página. Las capturas de `img/` pertenecen a sus titulares.
+```bash
+npm install
+npm run dev     # desarrollo
+npm test        # pruebas
+npm run build   # deja el sitio en dist/
+```
+
+Cada push a `main` prueba, compila y publica con GitHub Actions.
+
+**No agregar un `CNAME`, un service worker, almacenamiento del navegador ni una carpeta con el nombre de otro
+repositorio.** Los demás proyectos de la cuenta se publican bajo este mismo dominio. Una prueba lo comprueba.
+
+La licencia cubre el código. Las capturas de `public/img/` pertenecen a sus titulares.
